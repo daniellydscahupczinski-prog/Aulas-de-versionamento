@@ -9,6 +9,7 @@ print("Digite 7 para Celsius > Romer")
 print("Digite 8 para Romer > Celsius")
 print("Digite 9 para Celsius > Newton")
 print("Digite 10 para Newton > Celsius")
+print("Digite 11 para Dellisle > Celsius")
 
 valor = float(input())
 
@@ -71,6 +72,13 @@ elif valor == 10:
     temperatura = float(input())
     celsius = temperatura * 100/33
     print("A temperatura em Celsius é", celsius)
+
+elif valor == 11:
+    print("Qual a temperatura em Delisle?")
+    temperatura = float(input())
+    celsius = 100 - (temperatura * 2/3)
+    print("A temperatura em Celsius é", celsius)
+
 
 else:
     print("Digite uma das opções!!!")
