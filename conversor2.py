@@ -7,6 +7,8 @@ print("Digite 5 para Fahrenheit > Kelvin")
 print("Digite 6 para Kelvin > Fahrenheit")
 print("Digite 7 para Celsius > Romer")
 print("Digite 8 para Romer > Celsius")
+print("Digite 9 para Celsius > Newton")
+print("Digite 10 para Newton > Celsius")
 
 valor = float(input())
 
@@ -56,6 +58,18 @@ elif valor == 8:
     print("Qual a temperatura em Romer?")
     temperatura = float(input())
     celsius = ((temperatura - 7.5) * 40/21)
+    print("A temperatura em Celsius é", celsius)
+
+elif valor == 9:
+    print("Qual a temperatura em Celsius?")
+    temperatura = float(input())
+    newton = temperatura * 33/100
+    print("A temperatura em Newton é", newton)
+
+elif valor == 10:
+    print("Qual a temperatura em Newton?")
+    temperatura = float(input())
+    celsius = temperatura * 100/33
     print("A temperatura em Celsius é", celsius)
 
 else:
